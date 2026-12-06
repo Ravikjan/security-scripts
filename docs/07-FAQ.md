@@ -3,7 +3,7 @@
 ## Python не запускается, печатает просто «Python»
 
 Это заглушка Microsoft Store, а не интерпретатор. Установите настоящий Python
-и откройте новый терминал — подробности в
+и откройте новый терминал - подробности в
 [01-УСТАНОВКА](01-УСТАНОВКА.md#python-на-windows-ловушка-microsoft-store).
 
 ## `python -m unittest discover` пишет «Start directory is not importable»
@@ -51,7 +51,7 @@ python scripts/log_analyzer/analyze_logs.py events.csv --format win-csv
 - пользователь: `TargetUserName`, `SubjectUserName`, `UserName`, `Пользователь`
 - адрес: `IpAddress`, `SourceIp`, `SourceNetworkAddress`, `IP`
 
-Разделитель — запятая. Выгрузка `wevtutil epl` делает XML — её нужно сначала
+Разделитель - запятая. Выгрузка `wevtutil epl` делает XML - её нужно сначала
 преобразовать в CSV (пример команды есть в
 [02-АНАЛИЗ-ЛОГОВ](02-АНАЛИЗ-ЛОГОВ.md#как-получить-csv-из-журнала-windows)).
 
@@ -60,7 +60,7 @@ python scripts/log_analyzer/analyze_logs.py events.csv --format win-csv
 sshd пишет на одну неудачную попытку две строки: `Invalid user X from IP` и
 затем `Failed password for invalid user X from IP`. Если считать обе, счётчики
 удвоятся. Поэтому по умолчанию учитывается только `Failed password`, а флаг
-`--count-invalid-user` включает учёт строк `Invalid user` — он нужен для
+`--count-invalid-user` включает учёт строк `Invalid user` - он нужен для
 журналов, где аутентификация идёт только по ключам.
 
 ## Аудит показывает много «ПРОПУЩЕНО»
@@ -75,7 +75,7 @@ Start-Process pwsh -Verb RunAs -ArgumentList '-NoExit','-File','.\scripts\securi
 
 ## Код возврата 2 после `-Only`
 
-Если в `-Only` указан неизвестный идентификатор, выполнять нечего — скрипт
+Если в `-Only` указан неизвестный идентификатор, выполнять нечего - скрипт
 сообщает об этом и возвращает 2. Полный список:
 
 ```powershell
@@ -92,7 +92,7 @@ pwsh scripts/security_audit/Test-SecurityBaseline.ps1 -List
 
 Библиотека `ipaddress` считает непубличными не только RFC 1918, но и
 диапазоны документации (`192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`).
-В учебных образцах все адреса именно оттуда — это ожидаемо.
+В учебных образцах все адреса именно оттуда - это ожидаемо.
 
 ## Дефанг не применяется к входному тексту
 
@@ -120,10 +120,10 @@ Register-ScheduledTask -TaskName 'SecurityBaseline' -Action $action -Trigger $tr
 
 ## Где взять тестовые данные?
 
-В каталоге `samples/` — синтетический журнал sshd с атакой, CSV журнала
+В каталоге `samples/` - синтетический журнал sshd с атакой, CSV журнала
 Windows и текст отчёта с индикаторами. Все адреса вымышленные, домены из
 зарезервированных зон `.example` и `.test`.
 
 ## Как сообщить об ошибке?
 
-См. [CONTRIBUTING.md](../CONTRIBUTING.md). Для уязвимостей — [SECURITY.md](../SECURITY.md).
+См. [CONTRIBUTING.md](../CONTRIBUTING.md). Для уязвимостей - [SECURITY.md](../SECURITY.md).
