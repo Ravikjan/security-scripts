@@ -11,9 +11,9 @@ python scripts/log_analyzer/analyze_logs.py events.csv --format win-csv -o repor
 - Формат определяется автоматически (`--format auto`), но его можно задать явно.
 - Четыре правила: `brute-force`, `password-spray`, `success-after-failure`,
   `distributed-account-attack`.
-- Отчёты: консоль, JSON, CSV. Код возврата 1 при находках — для cron и CI.
+- Отчёты: консоль, JSON, CSV. Код возврата 1 при находках - для cron и CI.
 
-Полное описание параметров, порогов и JSON-схемы —
+Полное описание параметров, порогов и JSON-схемы -
 в [docs/02-АНАЛИЗ-ЛОГОВ.md](../../docs/02-АНАЛИЗ-ЛОГОВ.md).
 
 Модули: `loganalyzer/parsers.py` (разбор), `detectors.py` (правила),
